@@ -1,13 +1,13 @@
 {
  "mac": {
-  "build": 202612080944,
-  "version": "1.0 (202612080944)",
+  "build": 202612091017,
+  "version": "1.0 (202612091017)",
   "zip": "https://github.com/sofaspud-app/sofaspud-app.github.io/releases/download/v1.0/SofaSpud-mac.zip",
-  "sha256": "52ed09f8c94378d245f8321baa087b1c9ed08cbbb986fc3cd799847e74686d38"
+  "sha256": "75f29b82f29239b2134e36d3a886d818c1df977daf569e9621d19166874277b3"
  },
  "windows": {
-  "build": 202612080944,
-  "version": "1.0 (202612080944)",
+  "build": 202612091017,
+  "version": "1.0 (202612091017)",
   "exe": "https://github.com/sofaspud-app/sofaspud-app.github.io/releases/download/v1.0/SofaSpud.exe",
   "sig": "https://github.com/sofaspud-app/sofaspud-app.github.io/releases/download/v1.0/SofaSpud.exe.sig"
  }
